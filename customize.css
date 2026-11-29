@@ -9,9 +9,11 @@ body {
     line-height: 1.6;
 }
 main {
-    max-width: 600px;
+    width: 90%
+    max-width: 1000px;
     margin: 40px auto;
-    padding: 20px;
+    padding: 20px
+    text-align: left;
 }
 h1 {
     color: black;          
