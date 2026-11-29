@@ -1,13 +1,17 @@
 /* Totally nothing in here... */
 @import url('https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;700&display=swap');
 body {
-    background-color: white; 
-    color: black;           
-    font-family: Raleway, sans-serif, Arial;
-    max-width: 600px;
-    margin: 40px auto;       
-    padding: 20px;
+    background-color: white;
+    color: black;
+    font-family: Raleway, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
     line-height: 1.6;
+}
+main {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
     text-align: center;
 }
 h1 {
@@ -21,11 +25,39 @@ p {
     text-align: left;
 }
 div {
-    font size: 18px;
+    font-size: 18px;
     text-align: left;
 }
 #sailboat {
     max-width: 700px;
     width: 100%;
     height: auto;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    border-bottom: 1px solid #eeeeee;
+    position: sticky;
+    top: 0;
+    z-index: 999999999999999;
+}
+.navigation {
+    display: flex;
+    gap: 30px;
+}
+.logo {
+    color: black;
+    font-size: 24px;
+    margin: 0;
+}
+.navigation a {
+    font-size: 16px;
+    color: black;
+    text-decoration: none;
+}
+
+.navigation a:hover {
+    color: gray;
 }
