@@ -2,35 +2,51 @@
 <html lang="en-US">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>WLeiyin</title>
     <link rel="stylesheet" href="customize.css">
 </head>
 <body>
-   <!-- Nav Bar -->
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Main navigation">
         <h2 class="logo">Wleiyin</h2>
         <div class="navigation">
-            <a href="#home">Home</a>
-            <a href="#about">About Me</a>
-            <a href="#hobbies">Projects</a>
+            <a href="#home" id="home-link">Home</a>
+            <a href="#about" id="about-toggle" aria-controls="about" aria-expanded="false">About Me</a>
         </div>
     </nav>
-<!-- Other Stuff -->
-  <main>
-    <h1>Hello there! This is a Work In Progress so it looks really bad right now :(</h1>
-    <p>This is my website! You may be asking how I got here. Well, it was a boring afternoon when I decided to make a github repo. Cool, right?</p>
-    <p>So yeah, thats basically how this website came to life. Instead of wasting my time watching youtube, I decided to make a website (I also decided to learn HTML, CSS, and JS)! </p>
-    <h2>About me:</h2>
-    <div>
-        <p>I am a high schooler that is pretty interested in this newfound "web design" thingy (not really, I did that to increase my word count), and here are my hobbies:</p>
-        <ul>
-            <li>Table Tennis</li>
-            <li>Possibly running</li>
-            <li>Watching videos/video games</li>       
-        </ul>   
-    </div>
-    <img src="下西洋.svg" alt="Sailboat in water" id="sailboat">  
-  </main>
-</body>  
+    <main>
+        <section id="home" aria-labelledby="home-title">
+            <h1 id="home-title">Welcome!</h1>
+        </section>
+        <section id="about" aria-labelledby="about-title" hidden>
+            <h1 id="about-title">About me</h1>
+            <p>I am a high schooler interested in web design, and here are my hobbies:</p>
+            <ul>
+                <li>Table tennis</li>
+                <li>Possibly running</li>
+                <li>Watching videos and playing video games</li>
+            </ul>
+            <img src="下西洋.svg" alt="Sailboat in water" id="sailboat">
+        </section>
+    </main>
+    <script>
+        const aboutSection = document.getElementById("about");
+        const aboutToggle = document.getElementById("about-toggle");
+        const homeLink = document.getElementById("home-link");
+
+        aboutToggle.addEventListener("click", (event) => {
+            event.preventDefault();
+            aboutSection.hidden = !aboutSection.hidden;
+            aboutToggle.setAttribute("aria-expanded", String(!aboutSection.hidden));
+            window.location.hash = aboutSection.hidden ? "home" : "about";
+        });
+
+        homeLink.addEventListener("click", (event) => {
+            event.preventDefault();
+            aboutSection.hidden = true;
+            aboutToggle.setAttribute("aria-expanded", "false");
+            window.location.hash = "home";
+        });
+    </script>
+</body>
 </html>
-    
