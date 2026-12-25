@@ -14,21 +14,22 @@
             <a href="#about" id="about-toggle" aria-controls="about" aria-expanded="false">About Me</a>
         </div>
     </nav>
-    <main>
-        <section id="home" aria-labelledby="home-title">
-            <h1 id="home-title">Welcome!</h1>
-        </section>
-        <section id="about" aria-labelledby="about-title" hidden>
-            <h1 id="about-title">About me</h1>
-            <p>I am a high schooler interested in web design, and here are my hobbies:</p>
+    <main id="home"></main>
+    <section id="about" aria-labelledby="about-title" hidden>
+        <h1 id="about-title">Hello there! This is a Work In Progress so it looks really bad right now :(</h1>
+        <p>This is my website! You may be asking how I got here. Well, it was a boring afternoon when I decided to make a github repo. Cool, right?</p>
+        <p>So yeah, thats basically how this website came to life. Instead of wasting my time watching youtube, I decided to make a website (I also decided to learn HTML, CSS, and JS)! </p>
+        <h2>About me:</h2>
+        <div>
+            <p>I am a high schooler that is pretty interested in this newfound "web design" thingy (not really, I did that to increase my word count), and here are my hobbies:</p>
             <ul>
-                <li>Table tennis</li>
+                <li>Table Tennis</li>
                 <li>Possibly running</li>
-                <li>Watching videos and playing video games</li>
+                <li>Watching videos/video games</li>
             </ul>
-            <img src="下西洋.svg" alt="Sailboat in water" id="sailboat">
-        </section>
-    </main>
+        </div>
+        <img src="下西洋.svg" alt="Sailboat in water" id="sailboat">
+    </section>
     <script>
         const aboutSection = document.getElementById("about");
         const aboutToggle = document.getElementById("about-toggle");
